@@ -1,0 +1,784 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F244788A2E415FFB00B6FF53 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F24478892E415FFB00B6FF53 /* WidgetKit.framework */; };
+		F244788C2E415FFB00B6FF53 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F244788B2E415FFB00B6FF53 /* SwiftUI.framework */; };
+		F244789B2E415FFC00B6FF53 /* MyMangasWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F24478872E415FFB00B6FF53 /* MyMangasWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F24478992E415FFC00B6FF53 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2ED3C572DF77BB6001AA427 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F24478862E415FFB00B6FF53;
+			remoteInfo = MyMangasWidgetExtension;
+		};
+		F2ED3C6F2DF77BB8001AA427 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2ED3C572DF77BB6001AA427 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F2ED3C5E2DF77BB7001AA427;
+			remoteInfo = MyMangas;
+		};
+		F2ED3C792DF77BB8001AA427 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2ED3C572DF77BB6001AA427 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F2ED3C5E2DF77BB7001AA427;
+			remoteInfo = MyMangas;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F24478A02E415FFC00B6FF53 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F244789B2E415FFC00B6FF53 /* MyMangasWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F24478872E415FFB00B6FF53 /* MyMangasWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MyMangasWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F24478892E415FFB00B6FF53 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		F244788B2E415FFB00B6FF53 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		F24479F52E429B3700B6FF53 /* MyMangasWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MyMangasWidgetExtension.entitlements; sourceTree = "<group>"; };
+		F2ED3C5F2DF77BB7001AA427 /* MyMangas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyMangas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2ED3C6E2DF77BB8001AA427 /* MyMangasTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyMangasTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2ED3C782DF77BB8001AA427 /* MyMangasUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyMangasUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F244789C2E415FFC00B6FF53 /* Exceptions for "MyMangasWidget" folder in "MyMangasWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F24478862E415FFB00B6FF53 /* MyMangasWidgetExtension */;
+		};
+		F24479F12E42946800B6FF53 /* Exceptions for "MyMangas" folder in "MyMangasWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Domain/Extensions/String+URL.swift",
+				Domain/Resources/Colors.xcassets,
+				Domain/Resources/Localizable.xcstrings,
+				Repository/Model/MangaModel.swift,
+				Repository/Model/UserModel.swift,
+			);
+			target = F24478862E415FFB00B6FF53 /* MyMangasWidgetExtension */;
+		};
+		F24479FA2E42AD9400B6FF53 /* Exceptions for "MyMangas" folder in "MyMangas" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F2ED3C5E2DF77BB7001AA427 /* MyMangas */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F244788D2E415FFB00B6FF53 /* MyMangasWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F244789C2E415FFC00B6FF53 /* Exceptions for "MyMangasWidget" folder in "MyMangasWidgetExtension" target */,
+			);
+			path = MyMangasWidget;
+			sourceTree = "<group>";
+		};
+		F2ED3C612DF77BB7001AA427 /* MyMangas */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F24479FA2E42AD9400B6FF53 /* Exceptions for "MyMangas" folder in "MyMangas" target */,
+				F24479F12E42946800B6FF53 /* Exceptions for "MyMangas" folder in "MyMangasWidgetExtension" target */,
+			);
+			path = MyMangas;
+			sourceTree = "<group>";
+		};
+		F2ED3C712DF77BB8001AA427 /* MyMangasTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MyMangasTests;
+			sourceTree = "<group>";
+		};
+		F2ED3C7B2DF77BB8001AA427 /* MyMangasUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MyMangasUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F24478842E415FFB00B6FF53 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F244788C2E415FFB00B6FF53 /* SwiftUI.framework in Frameworks */,
+				F244788A2E415FFB00B6FF53 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C5C2DF77BB7001AA427 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C6B2DF77BB8001AA427 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C752DF77BB8001AA427 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F24478882E415FFB00B6FF53 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F24478892E415FFB00B6FF53 /* WidgetKit.framework */,
+				F244788B2E415FFB00B6FF53 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F2ED3C562DF77BB6001AA427 = {
+			isa = PBXGroup;
+			children = (
+				F24479F52E429B3700B6FF53 /* MyMangasWidgetExtension.entitlements */,
+				F2ED3C612DF77BB7001AA427 /* MyMangas */,
+				F2ED3C712DF77BB8001AA427 /* MyMangasTests */,
+				F2ED3C7B2DF77BB8001AA427 /* MyMangasUITests */,
+				F244788D2E415FFB00B6FF53 /* MyMangasWidget */,
+				F24478882E415FFB00B6FF53 /* Frameworks */,
+				F2ED3C602DF77BB7001AA427 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F2ED3C602DF77BB7001AA427 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F2ED3C5F2DF77BB7001AA427 /* MyMangas.app */,
+				F2ED3C6E2DF77BB8001AA427 /* MyMangasTests.xctest */,
+				F2ED3C782DF77BB8001AA427 /* MyMangasUITests.xctest */,
+				F24478872E415FFB00B6FF53 /* MyMangasWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F24478862E415FFB00B6FF53 /* MyMangasWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F244789D2E415FFC00B6FF53 /* Build configuration list for PBXNativeTarget "MyMangasWidgetExtension" */;
+			buildPhases = (
+				F24478832E415FFB00B6FF53 /* Sources */,
+				F24478842E415FFB00B6FF53 /* Frameworks */,
+				F24478852E415FFB00B6FF53 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F244788D2E415FFB00B6FF53 /* MyMangasWidget */,
+			);
+			name = MyMangasWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = MyMangasWidgetExtension;
+			productReference = F24478872E415FFB00B6FF53 /* MyMangasWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F2ED3C5E2DF77BB7001AA427 /* MyMangas */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2ED3C822DF77BB8001AA427 /* Build configuration list for PBXNativeTarget "MyMangas" */;
+			buildPhases = (
+				F2ED3C5B2DF77BB7001AA427 /* Sources */,
+				F2ED3C5C2DF77BB7001AA427 /* Frameworks */,
+				F2ED3C5D2DF77BB7001AA427 /* Resources */,
+				F24478A02E415FFC00B6FF53 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F244789A2E415FFC00B6FF53 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F2ED3C612DF77BB7001AA427 /* MyMangas */,
+			);
+			name = MyMangas;
+			packageProductDependencies = (
+			);
+			productName = MyMangas;
+			productReference = F2ED3C5F2DF77BB7001AA427 /* MyMangas.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F2ED3C6D2DF77BB8001AA427 /* MyMangasTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2ED3C852DF77BB8001AA427 /* Build configuration list for PBXNativeTarget "MyMangasTests" */;
+			buildPhases = (
+				F2ED3C6A2DF77BB8001AA427 /* Sources */,
+				F2ED3C6B2DF77BB8001AA427 /* Frameworks */,
+				F2ED3C6C2DF77BB8001AA427 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F2ED3C702DF77BB8001AA427 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F2ED3C712DF77BB8001AA427 /* MyMangasTests */,
+			);
+			name = MyMangasTests;
+			packageProductDependencies = (
+			);
+			productName = MyMangasTests;
+			productReference = F2ED3C6E2DF77BB8001AA427 /* MyMangasTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F2ED3C772DF77BB8001AA427 /* MyMangasUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2ED3C882DF77BB8001AA427 /* Build configuration list for PBXNativeTarget "MyMangasUITests" */;
+			buildPhases = (
+				F2ED3C742DF77BB8001AA427 /* Sources */,
+				F2ED3C752DF77BB8001AA427 /* Frameworks */,
+				F2ED3C762DF77BB8001AA427 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F2ED3C7A2DF77BB8001AA427 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F2ED3C7B2DF77BB8001AA427 /* MyMangasUITests */,
+			);
+			name = MyMangasUITests;
+			packageProductDependencies = (
+			);
+			productName = MyMangasUITests;
+			productReference = F2ED3C782DF77BB8001AA427 /* MyMangasUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F2ED3C572DF77BB6001AA427 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					F24478862E415FFB00B6FF53 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					F2ED3C5E2DF77BB7001AA427 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					F2ED3C6D2DF77BB8001AA427 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F2ED3C5E2DF77BB7001AA427;
+					};
+					F2ED3C772DF77BB8001AA427 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F2ED3C5E2DF77BB7001AA427;
+					};
+				};
+			};
+			buildConfigurationList = F2ED3C5A2DF77BB6001AA427 /* Build configuration list for PBXProject "MyMangas" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				es,
+			);
+			mainGroup = F2ED3C562DF77BB6001AA427;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F2ED3C602DF77BB7001AA427 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F2ED3C5E2DF77BB7001AA427 /* MyMangas */,
+				F2ED3C6D2DF77BB8001AA427 /* MyMangasTests */,
+				F2ED3C772DF77BB8001AA427 /* MyMangasUITests */,
+				F24478862E415FFB00B6FF53 /* MyMangasWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F24478852E415FFB00B6FF53 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C5D2DF77BB7001AA427 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C6C2DF77BB8001AA427 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C762DF77BB8001AA427 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F24478832E415FFB00B6FF53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C5B2DF77BB7001AA427 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C6A2DF77BB8001AA427 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2ED3C742DF77BB8001AA427 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F244789A2E415FFC00B6FF53 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F24478862E415FFB00B6FF53 /* MyMangasWidgetExtension */;
+			targetProxy = F24478992E415FFC00B6FF53 /* PBXContainerItemProxy */;
+		};
+		F2ED3C702DF77BB8001AA427 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F2ED3C5E2DF77BB7001AA427 /* MyMangas */;
+			targetProxy = F2ED3C6F2DF77BB8001AA427 /* PBXContainerItemProxy */;
+		};
+		F2ED3C7A2DF77BB8001AA427 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F2ED3C5E2DF77BB7001AA427 /* MyMangas */;
+			targetProxy = F2ED3C792DF77BB8001AA427 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F244789E2E415FFC00B6FF53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = MyMangasWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyMangasWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MyMangasWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilovepdf.www.MyMangas.MyMangasWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F244789F2E415FFC00B6FF53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = MyMangasWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyMangasWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MyMangasWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilovepdf.www.MyMangas.MyMangasWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F2ED3C802DF77BB8001AA427 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F2ED3C812DF77BB8001AA427 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F2ED3C832DF77BB8001AA427 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyMangas/MyMangas.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyMangas/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilovepdf.www.MyMangas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F2ED3C842DF77BB8001AA427 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyMangas/MyMangas.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MyMangas/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilovepdf.www.MyMangas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F2ED3C862DF77BB8001AA427 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilovepdf.www.MyMangasTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyMangas.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyMangas";
+			};
+			name = Debug;
+		};
+		F2ED3C872DF77BB8001AA427 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilovepdf.www.MyMangasTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyMangas.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyMangas";
+			};
+			name = Release;
+		};
+		F2ED3C892DF77BB8001AA427 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilovepdf.www.MyMangasUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyMangas;
+			};
+			name = Debug;
+		};
+		F2ED3C8A2DF77BB8001AA427 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WJ62M2J3X3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilovepdf.www.MyMangasUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyMangas;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F244789D2E415FFC00B6FF53 /* Build configuration list for PBXNativeTarget "MyMangasWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F244789E2E415FFC00B6FF53 /* Debug */,
+				F244789F2E415FFC00B6FF53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2ED3C5A2DF77BB6001AA427 /* Build configuration list for PBXProject "MyMangas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2ED3C802DF77BB8001AA427 /* Debug */,
+				F2ED3C812DF77BB8001AA427 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2ED3C822DF77BB8001AA427 /* Build configuration list for PBXNativeTarget "MyMangas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2ED3C832DF77BB8001AA427 /* Debug */,
+				F2ED3C842DF77BB8001AA427 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2ED3C852DF77BB8001AA427 /* Build configuration list for PBXNativeTarget "MyMangasTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2ED3C862DF77BB8001AA427 /* Debug */,
+				F2ED3C872DF77BB8001AA427 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2ED3C882DF77BB8001AA427 /* Build configuration list for PBXNativeTarget "MyMangasUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2ED3C892DF77BB8001AA427 /* Debug */,
+				F2ED3C8A2DF77BB8001AA427 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F2ED3C572DF77BB6001AA427 /* Project object */;
+}
